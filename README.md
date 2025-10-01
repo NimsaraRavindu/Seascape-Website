@@ -107,17 +107,6 @@ Heruni Perera
 
 Designed by Team G5(F)
 
-📬 Contact
-
-Address: No:134/5 Temple Road, Colombo, Sri Lanka
-Phone: +94 112 595 5982
-Email: seascape@gmail.com
-
-Follow us on:
-Facebook
- | Instagram
- | LinkedIn
- | Twitter
 
 ⚖ License
 
